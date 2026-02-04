@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="KoloryMAUI.MainPage"
+             Title="Kolory MAUI">
+
+    <Grid RowSpacing="25" Padding="30,30,30,60"
+      RowDefinitions="*,Auto,Auto,Auto,Auto"
+      ColumnDefinitions="*,Auto"
+      ColumnSpacing="25">
+
+        <Rectangle x:Name="rectangle" Grid.Row="0" Grid.ColumnSpan="2" Fill="Black" />
+
+        <Slider x:Name="sliderR" Grid.Row="1" ValueChanged="ValueChanged" Maximum="255"/>
+        <Label x:Name="labelR" Grid.Row="1" Grid.Column="1"
+           Text="0" TextColor="Red" FontSize="Medium" />
+
+        <Slider x:Name="sliderG" Grid.Row="2" ValueChanged="ValueChanged" Maximum="255"/>
+        <Label x:Name="labelG" Grid.Row="2" Grid.Column="1"
+           Text="0" TextColor="Green" FontSize="Medium" />
+
+        <Slider x:Name="sliderB" Grid.Row="3" ValueChanged="ValueChanged" Maximum="255"/>
+        <Label x:Name="labelB" Grid.Row="3" Grid.Column="1"
+           Text="0" TextColor="Blue" FontSize="Medium" />
+
+        <HorizontalStackLayout Grid.Row="4"
+                               Grid.ColumnSpan="2"
+                               HorizontalOptions="End"
+                               Spacing="10">
+
+            <Button x:Name="buttonRandomize" Text="Losuj" Clicked="RandomizePressed" />
+
+            <Button x:Name="buttonReset" Text="Wyczyść" Clicked="ResetPressed" IsEnabled="False"/>
+            
+        </HorizontalStackLayout>
+
+    </Grid>
+
+</ContentPage>
